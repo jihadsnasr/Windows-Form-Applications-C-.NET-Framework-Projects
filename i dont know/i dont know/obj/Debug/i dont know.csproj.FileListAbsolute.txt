@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\i dont know\i dont know\obj\Debug\i dont know.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\i dont know\i dont know\obj\Debug\i dont know.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\i dont know\i dont know\bin\Debug\i dont know.exe.config
+C:\Users\USER\source\repos\i dont know\i dont know\bin\Debug\i dont know.exe
+C:\Users\USER\source\repos\i dont know\i dont know\bin\Debug\i dont know.pdb
+C:\Users\USER\source\repos\i dont know\i dont know\obj\Debug\i dont know.exe
+C:\Users\USER\source\repos\i dont know\i dont know\obj\Debug\i dont know.pdb
+C:\Users\USER\source\repos\i dont know\i dont know\obj\Debug\i dont know.exe.config

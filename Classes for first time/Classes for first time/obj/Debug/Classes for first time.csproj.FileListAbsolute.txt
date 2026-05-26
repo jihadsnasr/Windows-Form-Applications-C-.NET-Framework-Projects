@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\Classes for first time\Classes for first time\bin\Debug\Classes for first time.exe.config
+C:\Users\USER\source\repos\Classes for first time\Classes for first time\bin\Debug\Classes for first time.exe
+C:\Users\USER\source\repos\Classes for first time\Classes for first time\bin\Debug\Classes for first time.pdb
+C:\Users\USER\source\repos\Classes for first time\Classes for first time\obj\Debug\Classes for first time.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\Classes for first time\Classes for first time\obj\Debug\Classes for first time.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\Classes for first time\Classes for first time\obj\Debug\Classes for first time.exe
+C:\Users\USER\source\repos\Classes for first time\Classes for first time\obj\Debug\Classes for first time.pdb
+C:\Users\USER\source\repos\Classes for first time\Classes for first time\obj\Debug\Classes for first time.exe.config

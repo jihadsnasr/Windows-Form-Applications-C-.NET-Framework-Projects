@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\class practice 2\class practice 2\bin\Debug\class practice 2.exe.config
+C:\Users\USER\source\repos\class practice 2\class practice 2\bin\Debug\class practice 2.exe
+C:\Users\USER\source\repos\class practice 2\class practice 2\bin\Debug\class practice 2.pdb
+C:\Users\USER\source\repos\class practice 2\class practice 2\obj\Debug\class practice 2.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\class practice 2\class practice 2\obj\Debug\class practice 2.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\class practice 2\class practice 2\obj\Debug\class practice 2.exe
+C:\Users\USER\source\repos\class practice 2\class practice 2\obj\Debug\class practice 2.pdb
+C:\Users\USER\source\repos\class practice 2\class practice 2\obj\Debug\class practice 2.exe.config

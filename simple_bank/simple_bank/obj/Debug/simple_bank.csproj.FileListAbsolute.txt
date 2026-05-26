@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\simple_bank\simple_bank\bin\Debug\simple_bank.exe.config
+C:\Users\USER\source\repos\simple_bank\simple_bank\bin\Debug\simple_bank.exe
+C:\Users\USER\source\repos\simple_bank\simple_bank\bin\Debug\simple_bank.pdb
+C:\Users\USER\source\repos\simple_bank\simple_bank\obj\Debug\simple_bank.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\simple_bank\simple_bank\obj\Debug\simple_bank.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\simple_bank\simple_bank\obj\Debug\simple_bank.exe
+C:\Users\USER\source\repos\simple_bank\simple_bank\obj\Debug\simple_bank.pdb
+C:\Users\USER\source\repos\simple_bank\simple_bank\obj\Debug\simple_bank.exe.config

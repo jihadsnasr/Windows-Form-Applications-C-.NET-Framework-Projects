@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\test106\test106\bin\Debug\test106.exe.config
+C:\Users\USER\source\repos\test106\test106\bin\Debug\test106.exe
+C:\Users\USER\source\repos\test106\test106\bin\Debug\test106.pdb
+C:\Users\USER\source\repos\test106\test106\obj\Debug\test106.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\test106\test106\obj\Debug\test106.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\test106\test106\obj\Debug\test106.exe
+C:\Users\USER\source\repos\test106\test106\obj\Debug\test106.pdb
+C:\Users\USER\source\repos\test106\test106\obj\Debug\test106.exe.config

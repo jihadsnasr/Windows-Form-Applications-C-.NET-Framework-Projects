@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\THE_DAWG\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A51695C8-BF44-4B7C-B076-28A048A662F3}|THE_DAWG\\THE_DAWG.csproj|c:\\users\\user\\source\\repos\\the_dawg\\the_dawg\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A51695C8-BF44-4B7C-B076-28A048A662F3}|THE_DAWG\\THE_DAWG.csproj|solutionrelative:the_dawg\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\THE_DAWG\\THE_DAWG\\Program.cs",
+              "RelativeDocumentMoniker": "THE_DAWG\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\THE_DAWG\\THE_DAWG\\Program.cs*",
+              "RelativeToolTip": "THE_DAWG\\Program.cs*",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAowFkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:40:47.89Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

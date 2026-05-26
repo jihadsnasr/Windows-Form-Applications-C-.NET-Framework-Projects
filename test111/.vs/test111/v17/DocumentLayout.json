@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\test111\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{893B8265-6940-40BB-A18D-DC0AD949F6FA}|test111\\test111.csproj|c:\\users\\user\\source\\repos\\test111\\test111\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{893B8265-6940-40BB-A18D-DC0AD949F6FA}|test111\\test111.csproj|solutionrelative:test111\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\test111\\test111\\Program.cs",
+              "RelativeDocumentMoniker": "test111\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\test111\\test111\\Program.cs",
+              "RelativeToolTip": "test111\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwBQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T19:39:41.775Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

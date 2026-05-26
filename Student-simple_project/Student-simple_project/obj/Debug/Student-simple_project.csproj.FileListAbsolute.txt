@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\Student-simple_project\Student-simple_project\bin\Debug\Student-simple_project.exe.config
+C:\Users\USER\source\repos\Student-simple_project\Student-simple_project\bin\Debug\Student-simple_project.exe
+C:\Users\USER\source\repos\Student-simple_project\Student-simple_project\bin\Debug\Student-simple_project.pdb
+C:\Users\USER\source\repos\Student-simple_project\Student-simple_project\obj\Debug\Student-simple_project.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\Student-simple_project\Student-simple_project\obj\Debug\Student-simple_project.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\Student-simple_project\Student-simple_project\obj\Debug\Student-simple_project.exe
+C:\Users\USER\source\repos\Student-simple_project\Student-simple_project\obj\Debug\Student-simple_project.pdb
+C:\Users\USER\source\repos\Student-simple_project\Student-simple_project\obj\Debug\Student-simple_project.exe.config

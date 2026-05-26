@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\got_back\got_back\bin\Debug\got_back.exe.config
+C:\Users\USER\source\repos\got_back\got_back\bin\Debug\got_back.exe
+C:\Users\USER\source\repos\got_back\got_back\bin\Debug\got_back.pdb
+C:\Users\USER\source\repos\got_back\got_back\obj\Debug\got_back.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\got_back\got_back\obj\Debug\got_back.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\got_back\got_back\obj\Debug\got_back.exe
+C:\Users\USER\source\repos\got_back\got_back\obj\Debug\got_back.pdb
+C:\Users\USER\source\repos\got_back\got_back\obj\Debug\got_back.exe.config

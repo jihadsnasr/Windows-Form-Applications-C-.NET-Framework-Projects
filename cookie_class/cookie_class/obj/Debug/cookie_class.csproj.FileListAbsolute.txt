@@ -1,0 +1,7 @@
+C:\Users\USER\source\repos\cookie_class\cookie_class\bin\Debug\cookie_class.exe.config
+C:\Users\USER\source\repos\cookie_class\cookie_class\bin\Debug\cookie_class.exe
+C:\Users\USER\source\repos\cookie_class\cookie_class\bin\Debug\cookie_class.pdb
+C:\Users\USER\source\repos\cookie_class\cookie_class\obj\Debug\cookie_class.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\cookie_class\cookie_class\obj\Debug\cookie_class.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\cookie_class\cookie_class\obj\Debug\cookie_class.exe
+C:\Users\USER\source\repos\cookie_class\cookie_class\obj\Debug\cookie_class.pdb

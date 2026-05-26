@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\Arrays for first time\Arrays for first time\bin\Debug\Arrays for first time.exe.config
+C:\Users\USER\source\repos\Arrays for first time\Arrays for first time\bin\Debug\Arrays for first time.exe
+C:\Users\USER\source\repos\Arrays for first time\Arrays for first time\bin\Debug\Arrays for first time.pdb
+C:\Users\USER\source\repos\Arrays for first time\Arrays for first time\obj\Debug\Arrays for first time.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\Arrays for first time\Arrays for first time\obj\Debug\Arrays for first time.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\Arrays for first time\Arrays for first time\obj\Debug\Arrays for first time.exe
+C:\Users\USER\source\repos\Arrays for first time\Arrays for first time\obj\Debug\Arrays for first time.pdb
+C:\Users\USER\source\repos\Arrays for first time\Arrays for first time\obj\Debug\Arrays for first time.exe.config

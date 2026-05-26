@@ -1,0 +1,7 @@
+C:\Users\USER\source\repos\2d arrays testing\2d arrays testing\bin\Debug\2d arrays testing.exe.config
+C:\Users\USER\source\repos\2d arrays testing\2d arrays testing\bin\Debug\2d arrays testing.exe
+C:\Users\USER\source\repos\2d arrays testing\2d arrays testing\bin\Debug\2d arrays testing.pdb
+C:\Users\USER\source\repos\2d arrays testing\2d arrays testing\obj\Debug\2d arrays testing.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\2d arrays testing\2d arrays testing\obj\Debug\2d arrays testing.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\2d arrays testing\2d arrays testing\obj\Debug\2d arrays testing.exe
+C:\Users\USER\source\repos\2d arrays testing\2d arrays testing\obj\Debug\2d arrays testing.pdb

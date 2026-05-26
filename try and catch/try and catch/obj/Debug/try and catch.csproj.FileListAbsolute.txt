@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\try and catch\try and catch\bin\Debug\try and catch.exe.config
+C:\Users\USER\source\repos\try and catch\try and catch\bin\Debug\try and catch.exe
+C:\Users\USER\source\repos\try and catch\try and catch\bin\Debug\try and catch.pdb
+C:\Users\USER\source\repos\try and catch\try and catch\obj\Debug\try and catch.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\try and catch\try and catch\obj\Debug\try and catch.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\try and catch\try and catch\obj\Debug\try and catch.exe
+C:\Users\USER\source\repos\try and catch\try and catch\obj\Debug\try and catch.pdb
+C:\Users\USER\source\repos\try and catch\try and catch\obj\Debug\try and catch.exe.config

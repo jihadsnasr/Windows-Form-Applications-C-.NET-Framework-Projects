@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\iAppear\iAppear\obj\Debug\iAppear.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\iAppear\iAppear\obj\Debug\iAppear.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\iAppear\iAppear\bin\Debug\iAppear.exe.config
+C:\Users\USER\source\repos\iAppear\iAppear\bin\Debug\iAppear.exe
+C:\Users\USER\source\repos\iAppear\iAppear\bin\Debug\iAppear.pdb
+C:\Users\USER\source\repos\iAppear\iAppear\obj\Debug\iAppear.exe
+C:\Users\USER\source\repos\iAppear\iAppear\obj\Debug\iAppear.pdb
+C:\Users\USER\source\repos\iAppear\iAppear\obj\Debug\iAppear.exe.config

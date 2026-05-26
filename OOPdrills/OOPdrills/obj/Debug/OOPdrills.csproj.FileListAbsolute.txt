@@ -1,0 +1,7 @@
+C:\Users\USER\source\repos\OOPdrills\OOPdrills\bin\Debug\OOPdrills.exe.config
+C:\Users\USER\source\repos\OOPdrills\OOPdrills\bin\Debug\OOPdrills.exe
+C:\Users\USER\source\repos\OOPdrills\OOPdrills\bin\Debug\OOPdrills.pdb
+C:\Users\USER\source\repos\OOPdrills\OOPdrills\obj\Debug\OOPdrills.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\OOPdrills\OOPdrills\obj\Debug\OOPdrills.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\OOPdrills\OOPdrills\obj\Debug\OOPdrills.exe
+C:\Users\USER\source\repos\OOPdrills\OOPdrills\obj\Debug\OOPdrills.pdb

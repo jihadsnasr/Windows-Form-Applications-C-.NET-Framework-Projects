@@ -1,0 +1,4 @@
+C:\Users\USER\source\repos\jihad'sfirstcsharp\jihad'sfirstcsharp\obj\Debug\net8.0\jihad'sfirstcsharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\jihad'sfirstcsharp\jihad'sfirstcsharp\obj\Debug\net8.0\jihad'sfirstcsharp.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\jihad'sfirstcsharp\jihad'sfirstcsharp\obj\Debug\net8.0\jihad'sfirstcsharp.AssemblyInfo.cs
+C:\Users\USER\source\repos\jihad'sfirstcsharp\jihad'sfirstcsharp\obj\Debug\net8.0\jihad'sfirstcsharp.csproj.CoreCompileInputs.cache

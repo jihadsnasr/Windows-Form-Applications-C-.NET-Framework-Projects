@@ -1,0 +1,7 @@
+C:\Users\USER\source\repos\ma3_jawad\ma3_jawad\bin\Debug\ma3_jawad.exe.config
+C:\Users\USER\source\repos\ma3_jawad\ma3_jawad\bin\Debug\ma3_jawad.exe
+C:\Users\USER\source\repos\ma3_jawad\ma3_jawad\bin\Debug\ma3_jawad.pdb
+C:\Users\USER\source\repos\ma3_jawad\ma3_jawad\obj\Debug\ma3_jawad.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\ma3_jawad\ma3_jawad\obj\Debug\ma3_jawad.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\ma3_jawad\ma3_jawad\obj\Debug\ma3_jawad.exe
+C:\Users\USER\source\repos\ma3_jawad\ma3_jawad\obj\Debug\ma3_jawad.pdb

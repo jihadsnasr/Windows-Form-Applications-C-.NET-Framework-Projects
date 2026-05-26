@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\simple_dice_game\simple_dice_game\bin\Debug\simple_dice_game.exe.config
+C:\Users\USER\source\repos\simple_dice_game\simple_dice_game\bin\Debug\simple_dice_game.exe
+C:\Users\USER\source\repos\simple_dice_game\simple_dice_game\bin\Debug\simple_dice_game.pdb
+C:\Users\USER\source\repos\simple_dice_game\simple_dice_game\obj\Debug\simple_dice_game.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\simple_dice_game\simple_dice_game\obj\Debug\simple_dice_game.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\simple_dice_game\simple_dice_game\obj\Debug\simple_dice_game.exe
+C:\Users\USER\source\repos\simple_dice_game\simple_dice_game\obj\Debug\simple_dice_game.pdb
+C:\Users\USER\source\repos\simple_dice_game\simple_dice_game\obj\Debug\simple_dice_game.exe.config

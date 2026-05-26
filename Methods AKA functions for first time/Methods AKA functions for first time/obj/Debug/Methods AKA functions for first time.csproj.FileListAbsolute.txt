@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\Methods AKA functions for first time\Methods AKA functions for first time\bin\Debug\Methods AKA functions for first time.exe.config
+C:\Users\USER\source\repos\Methods AKA functions for first time\Methods AKA functions for first time\bin\Debug\Methods AKA functions for first time.exe
+C:\Users\USER\source\repos\Methods AKA functions for first time\Methods AKA functions for first time\bin\Debug\Methods AKA functions for first time.pdb
+C:\Users\USER\source\repos\Methods AKA functions for first time\Methods AKA functions for first time\obj\Debug\Methods AKA functions for first time.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\Methods AKA functions for first time\Methods AKA functions for first time\obj\Debug\Methods AKA functions for first time.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\Methods AKA functions for first time\Methods AKA functions for first time\obj\Debug\Methods AKA functions for first time.exe
+C:\Users\USER\source\repos\Methods AKA functions for first time\Methods AKA functions for first time\obj\Debug\Methods AKA functions for first time.pdb
+C:\Users\USER\source\repos\Methods AKA functions for first time\Methods AKA functions for first time\obj\Debug\Methods AKA functions for first time.exe.config

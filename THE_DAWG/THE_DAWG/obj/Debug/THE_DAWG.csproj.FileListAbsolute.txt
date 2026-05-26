@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\THE_DAWG\THE_DAWG\bin\Debug\THE_DAWG.exe.config
+C:\Users\USER\source\repos\THE_DAWG\THE_DAWG\bin\Debug\THE_DAWG.exe
+C:\Users\USER\source\repos\THE_DAWG\THE_DAWG\bin\Debug\THE_DAWG.pdb
+C:\Users\USER\source\repos\THE_DAWG\THE_DAWG\obj\Debug\THE_DAWG.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\THE_DAWG\THE_DAWG\obj\Debug\THE_DAWG.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\THE_DAWG\THE_DAWG\obj\Debug\THE_DAWG.exe
+C:\Users\USER\source\repos\THE_DAWG\THE_DAWG\obj\Debug\THE_DAWG.pdb
+C:\Users\USER\source\repos\THE_DAWG\THE_DAWG\obj\Debug\THE_DAWG.exe.config

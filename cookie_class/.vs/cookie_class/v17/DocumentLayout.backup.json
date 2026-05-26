@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\cookie_class\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1130CA02-8750-4385-BAAF-91BC8A37A9BD}|cookie_class\\cookie_class.csproj|c:\\users\\user\\source\\repos\\cookie_class\\cookie_class\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1130CA02-8750-4385-BAAF-91BC8A37A9BD}|cookie_class\\cookie_class.csproj|solutionrelative:cookie_class\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\cookie_class\\cookie_class\\Program.cs",
+              "RelativeDocumentMoniker": "cookie_class\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\cookie_class\\cookie_class\\Program.cs*",
+              "RelativeToolTip": "cookie_class\\Program.cs*",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwBgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T14:28:20.359Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

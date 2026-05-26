@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\Simple_Combat_Game\Simple_Combat_Game\bin\Debug\Simple_Combat_Game.exe.config
+C:\Users\USER\source\repos\Simple_Combat_Game\Simple_Combat_Game\bin\Debug\Simple_Combat_Game.exe
+C:\Users\USER\source\repos\Simple_Combat_Game\Simple_Combat_Game\bin\Debug\Simple_Combat_Game.pdb
+C:\Users\USER\source\repos\Simple_Combat_Game\Simple_Combat_Game\obj\Debug\Simple_Combat_Game.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\Simple_Combat_Game\Simple_Combat_Game\obj\Debug\Simple_Combat_Game.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\Simple_Combat_Game\Simple_Combat_Game\obj\Debug\Simple_Combat_Game.exe
+C:\Users\USER\source\repos\Simple_Combat_Game\Simple_Combat_Game\obj\Debug\Simple_Combat_Game.pdb
+C:\Users\USER\source\repos\Simple_Combat_Game\Simple_Combat_Game\obj\Debug\Simple_Combat_Game.exe.config

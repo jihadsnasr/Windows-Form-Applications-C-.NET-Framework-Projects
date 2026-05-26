@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\tp_one_practice\tp_one_practice\bin\Debug\tp_one_practice.exe.config
+C:\Users\USER\source\repos\tp_one_practice\tp_one_practice\bin\Debug\tp_one_practice.exe
+C:\Users\USER\source\repos\tp_one_practice\tp_one_practice\bin\Debug\tp_one_practice.pdb
+C:\Users\USER\source\repos\tp_one_practice\tp_one_practice\obj\Debug\tp_one_practice.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\tp_one_practice\tp_one_practice\obj\Debug\tp_one_practice.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\tp_one_practice\tp_one_practice\obj\Debug\tp_one_practice.exe
+C:\Users\USER\source\repos\tp_one_practice\tp_one_practice\obj\Debug\tp_one_practice.pdb
+C:\Users\USER\source\repos\tp_one_practice\tp_one_practice\obj\Debug\tp_one_practice.exe.config

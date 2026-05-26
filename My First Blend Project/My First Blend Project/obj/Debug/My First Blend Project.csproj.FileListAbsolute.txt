@@ -1,0 +1,16 @@
+C:\Users\USER\source\repos\My First Blend Project\My First Blend Project\bin\Debug\My First Blend Project.exe.config
+C:\Users\USER\source\repos\My First Blend Project\My First Blend Project\bin\Debug\My First Blend Project.exe
+C:\Users\USER\source\repos\My First Blend Project\My First Blend Project\bin\Debug\My First Blend Project.pdb
+C:\Users\USER\source\repos\My First Blend Project\My First Blend Project\obj\Debug\My First Blend Project.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\My First Blend Project\My First Blend Project\obj\Debug\MainWindow.g.cs
+C:\Users\USER\source\repos\My First Blend Project\My First Blend Project\obj\Debug\App.g.cs
+C:\Users\USER\source\repos\My First Blend Project\My First Blend Project\obj\Debug\My First Blend Project_MarkupCompile.cache
+C:\Users\USER\source\repos\My First Blend Project\My First Blend Project\obj\Debug\My First Blend Project_MarkupCompile.lref
+C:\Users\USER\source\repos\My First Blend Project\My First Blend Project\obj\Debug\MainWindow.baml
+C:\Users\USER\source\repos\My First Blend Project\My First Blend Project\obj\Debug\My First Blend Project.g.resources
+C:\Users\USER\source\repos\My First Blend Project\My First Blend Project\obj\Debug\My_First_Blend_Project.Properties.Resources.resources
+C:\Users\USER\source\repos\My First Blend Project\My First Blend Project\obj\Debug\My First Blend Project.csproj.GenerateResource.cache
+C:\Users\USER\source\repos\My First Blend Project\My First Blend Project\obj\Debug\My First Blend Project.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\My First Blend Project\My First Blend Project\obj\Debug\My First Blend Project.exe
+C:\Users\USER\source\repos\My First Blend Project\My First Blend Project\obj\Debug\My First Blend Project.pdb
+C:\Users\USER\source\repos\My First Blend Project\My First Blend Project\obj\Debug\My First Blend Project.exe.config

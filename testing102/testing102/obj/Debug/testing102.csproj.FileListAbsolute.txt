@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\testing102\testing102\bin\Debug\testing102.exe.config
+C:\Users\USER\source\repos\testing102\testing102\bin\Debug\testing102.exe
+C:\Users\USER\source\repos\testing102\testing102\bin\Debug\testing102.pdb
+C:\Users\USER\source\repos\testing102\testing102\obj\Debug\testing102.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\testing102\testing102\obj\Debug\testing102.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\testing102\testing102\obj\Debug\testing102.exe
+C:\Users\USER\source\repos\testing102\testing102\obj\Debug\testing102.pdb
+C:\Users\USER\source\repos\testing102\testing102\obj\Debug\testing102.exe.config

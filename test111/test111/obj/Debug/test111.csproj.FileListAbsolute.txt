@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\test111\test111\bin\Debug\test111.exe.config
+C:\Users\USER\source\repos\test111\test111\bin\Debug\test111.exe
+C:\Users\USER\source\repos\test111\test111\bin\Debug\test111.pdb
+C:\Users\USER\source\repos\test111\test111\obj\Debug\test111.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\test111\test111\obj\Debug\test111.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\test111\test111\obj\Debug\test111.exe
+C:\Users\USER\source\repos\test111\test111\obj\Debug\test111.pdb
+C:\Users\USER\source\repos\test111\test111\obj\Debug\test111.exe.config

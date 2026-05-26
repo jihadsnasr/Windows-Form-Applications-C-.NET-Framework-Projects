@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\ma3_ahmad\ma3_ahmad\bin\Debug\ma3_ahmad.exe.config
+C:\Users\USER\source\repos\ma3_ahmad\ma3_ahmad\bin\Debug\ma3_ahmad.exe
+C:\Users\USER\source\repos\ma3_ahmad\ma3_ahmad\bin\Debug\ma3_ahmad.pdb
+C:\Users\USER\source\repos\ma3_ahmad\ma3_ahmad\obj\Debug\ma3_ahmad.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\ma3_ahmad\ma3_ahmad\obj\Debug\ma3_ahmad.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\ma3_ahmad\ma3_ahmad\obj\Debug\ma3_ahmad.exe
+C:\Users\USER\source\repos\ma3_ahmad\ma3_ahmad\obj\Debug\ma3_ahmad.pdb
+C:\Users\USER\source\repos\ma3_ahmad\ma3_ahmad\obj\Debug\ma3_ahmad.exe.config

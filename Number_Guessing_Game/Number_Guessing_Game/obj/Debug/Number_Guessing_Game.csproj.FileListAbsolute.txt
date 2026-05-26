@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\Number_Guessing_Game\Number_Guessing_Game\bin\Debug\Number_Guessing_Game.exe.config
+C:\Users\USER\source\repos\Number_Guessing_Game\Number_Guessing_Game\bin\Debug\Number_Guessing_Game.exe
+C:\Users\USER\source\repos\Number_Guessing_Game\Number_Guessing_Game\bin\Debug\Number_Guessing_Game.pdb
+C:\Users\USER\source\repos\Number_Guessing_Game\Number_Guessing_Game\obj\Debug\Number_Guessing_Game.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\Number_Guessing_Game\Number_Guessing_Game\obj\Debug\Number_Guessing_Game.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\Number_Guessing_Game\Number_Guessing_Game\obj\Debug\Number_Guessing_Game.exe
+C:\Users\USER\source\repos\Number_Guessing_Game\Number_Guessing_Game\obj\Debug\Number_Guessing_Game.pdb
+C:\Users\USER\source\repos\Number_Guessing_Game\Number_Guessing_Game\obj\Debug\Number_Guessing_Game.exe.config

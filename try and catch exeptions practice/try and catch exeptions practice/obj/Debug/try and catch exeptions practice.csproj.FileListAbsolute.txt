@@ -1,0 +1,8 @@
+C:\Users\USER\source\repos\try and catch exeptions practice\try and catch exeptions practice\bin\Debug\try and catch exeptions practice.exe.config
+C:\Users\USER\source\repos\try and catch exeptions practice\try and catch exeptions practice\bin\Debug\try and catch exeptions practice.exe
+C:\Users\USER\source\repos\try and catch exeptions practice\try and catch exeptions practice\bin\Debug\try and catch exeptions practice.pdb
+C:\Users\USER\source\repos\try and catch exeptions practice\try and catch exeptions practice\obj\Debug\try and catch exeptions practice.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\try and catch exeptions practice\try and catch exeptions practice\obj\Debug\try and catch exeptions practice.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\try and catch exeptions practice\try and catch exeptions practice\obj\Debug\try and catch exeptions practice.exe
+C:\Users\USER\source\repos\try and catch exeptions practice\try and catch exeptions practice\obj\Debug\try and catch exeptions practice.pdb
+C:\Users\USER\source\repos\try and catch exeptions practice\try and catch exeptions practice\obj\Debug\try and catch exeptions practice.exe.config
