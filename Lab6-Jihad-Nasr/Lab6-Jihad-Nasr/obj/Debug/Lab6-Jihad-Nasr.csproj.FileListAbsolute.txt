@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\Lab6-Jihad-Nasr\Lab6-Jihad-Nasr\obj\Debug\Lab6-Jihad-Nasr.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Lab6-Jihad-Nasr\Lab6-Jihad-Nasr\obj\Debug\Lab6_Jihad_Nasr.Form1.resources
+C:\Users\user\source\repos\Lab6-Jihad-Nasr\Lab6-Jihad-Nasr\obj\Debug\Lab6_Jihad_Nasr.Properties.Resources.resources
+C:\Users\user\source\repos\Lab6-Jihad-Nasr\Lab6-Jihad-Nasr\obj\Debug\Lab6-Jihad-Nasr.csproj.GenerateResource.cache
+C:\Users\user\source\repos\Lab6-Jihad-Nasr\Lab6-Jihad-Nasr\obj\Debug\Lab6-Jihad-Nasr.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Lab6-Jihad-Nasr\Lab6-Jihad-Nasr\bin\Debug\Lab6-Jihad-Nasr.exe.config
+C:\Users\user\source\repos\Lab6-Jihad-Nasr\Lab6-Jihad-Nasr\bin\Debug\Lab6-Jihad-Nasr.exe
+C:\Users\user\source\repos\Lab6-Jihad-Nasr\Lab6-Jihad-Nasr\bin\Debug\Lab6-Jihad-Nasr.pdb
+C:\Users\user\source\repos\Lab6-Jihad-Nasr\Lab6-Jihad-Nasr\obj\Debug\Lab6-Jihad-Nasr.exe
+C:\Users\user\source\repos\Lab6-Jihad-Nasr\Lab6-Jihad-Nasr\obj\Debug\Lab6-Jihad-Nasr.pdb

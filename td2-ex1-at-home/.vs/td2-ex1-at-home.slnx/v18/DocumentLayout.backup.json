@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\td2-ex1-at-home\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{10247BC0-BD7E-42BA-9AEF-E2E6512C6D6E}|td2-ex1-at-home\\td2-ex1-at-home.csproj|C:\\Users\\user\\source\\repos\\td2-ex1-at-home\\td2-ex1-at-home\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{10247BC0-BD7E-42BA-9AEF-E2E6512C6D6E}|td2-ex1-at-home\\td2-ex1-at-home.csproj|solutionrelative:td2-ex1-at-home\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10247BC0-BD7E-42BA-9AEF-E2E6512C6D6E}|td2-ex1-at-home\\td2-ex1-at-home.csproj|c:\\users\\user\\source\\repos\\td2-ex1-at-home\\td2-ex1-at-home\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10247BC0-BD7E-42BA-9AEF-E2E6512C6D6E}|td2-ex1-at-home\\td2-ex1-at-home.csproj|solutionrelative:td2-ex1-at-home\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\td2-ex1-at-home\\td2-ex1-at-home\\Form1.cs",
+              "RelativeDocumentMoniker": "td2-ex1-at-home\\Form1.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\td2-ex1-at-home\\td2-ex1-at-home\\Form1.cs",
+              "RelativeToolTip": "td2-ex1-at-home\\Form1.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAqwF0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T15:20:28.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\td2-ex1-at-home\\td2-ex1-at-home\\Form1.cs",
+              "RelativeDocumentMoniker": "td2-ex1-at-home\\Form1.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\td2-ex1-at-home\\td2-ex1-at-home\\Form1.cs [Design]",
+              "RelativeToolTip": "td2-ex1-at-home\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:55:15.969Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

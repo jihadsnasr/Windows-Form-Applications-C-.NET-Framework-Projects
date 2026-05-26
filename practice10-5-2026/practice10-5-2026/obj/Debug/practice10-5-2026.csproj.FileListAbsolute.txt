@@ -1,0 +1,13 @@
+C:\Users\user\source\repos\practice10-5-2026\practice10-5-2026\bin\Debug\practice10-5-2026.exe.config
+C:\Users\user\source\repos\practice10-5-2026\practice10-5-2026\bin\Debug\practice10-5-2026.exe
+C:\Users\user\source\repos\practice10-5-2026\practice10-5-2026\bin\Debug\practice10-5-2026.pdb
+C:\Users\user\source\repos\practice10-5-2026\practice10-5-2026\obj\Debug\practice10-5-2026.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\practice10-5-2026\practice10-5-2026\obj\Debug\practice10_5_2026.Form1.resources
+C:\Users\user\source\repos\practice10-5-2026\practice10-5-2026\obj\Debug\practice10_5_2026.Properties.Resources.resources
+C:\Users\user\source\repos\practice10-5-2026\practice10-5-2026\obj\Debug\practice10-5-2026.csproj.GenerateResource.cache
+C:\Users\user\source\repos\practice10-5-2026\practice10-5-2026\obj\Debug\practice10-5-2026.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\practice10-5-2026\practice10-5-2026\obj\Debug\practice10-5-2026.exe
+C:\Users\user\source\repos\practice10-5-2026\practice10-5-2026\obj\Debug\practice10-5-2026.pdb
+C:\Users\user\source\repos\practice10-5-2026\practice10-5-2026\bin\Debug\System.Data.OleDb.dll
+C:\Users\user\source\repos\practice10-5-2026\practice10-5-2026\bin\Debug\System.Data.OleDb.xml
+C:\Users\user\source\repos\practice10-5-2026\practice10-5-2026\obj\Debug\practice.F27F7FFD.Up2Date

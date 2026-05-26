@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\encode_decode_images\encode_decode_images\bin\Debug\encode_decode_images.exe.config
+C:\Users\user\source\repos\encode_decode_images\encode_decode_images\bin\Debug\encode_decode_images.exe
+C:\Users\user\source\repos\encode_decode_images\encode_decode_images\bin\Debug\encode_decode_images.pdb
+C:\Users\user\source\repos\encode_decode_images\encode_decode_images\obj\Debug\encode_decode_images.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\encode_decode_images\encode_decode_images\obj\Debug\encode_decode_images.Form1.resources
+C:\Users\user\source\repos\encode_decode_images\encode_decode_images\obj\Debug\encode_decode_images.Properties.Resources.resources
+C:\Users\user\source\repos\encode_decode_images\encode_decode_images\obj\Debug\encode_decode_images.csproj.GenerateResource.cache
+C:\Users\user\source\repos\encode_decode_images\encode_decode_images\obj\Debug\encode_decode_images.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\encode_decode_images\encode_decode_images\obj\Debug\encode_decode_images.exe
+C:\Users\user\source\repos\encode_decode_images\encode_decode_images\obj\Debug\encode_decode_images.pdb
+C:\Users\user\source\repos\encode_decode_images\encode_decode_images\bin\Debug\encode_decode_images.exe.manifest
+C:\Users\user\source\repos\encode_decode_images\encode_decode_images\bin\Debug\encode_decode_images.application
+C:\Users\user\source\repos\encode_decode_images\encode_decode_images\obj\Debug\encode_decode_images.exe.manifest
+C:\Users\user\source\repos\encode_decode_images\encode_decode_images\obj\Debug\encode_decode_images.application

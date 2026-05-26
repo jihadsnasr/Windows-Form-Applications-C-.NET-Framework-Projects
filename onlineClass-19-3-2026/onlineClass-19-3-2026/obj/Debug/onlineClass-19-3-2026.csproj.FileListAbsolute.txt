@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\onlineClass-19-3-2026\onlineClass-19-3-2026\obj\Debug\onlineClass-19-3-2026.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\onlineClass-19-3-2026\onlineClass-19-3-2026\obj\Debug\onlineClass_19_3_2026.Form1.resources
+C:\Users\user\source\repos\onlineClass-19-3-2026\onlineClass-19-3-2026\obj\Debug\onlineClass_19_3_2026.Properties.Resources.resources
+C:\Users\user\source\repos\onlineClass-19-3-2026\onlineClass-19-3-2026\obj\Debug\onlineClass-19-3-2026.csproj.GenerateResource.cache
+C:\Users\user\source\repos\onlineClass-19-3-2026\onlineClass-19-3-2026\obj\Debug\onlineClass-19-3-2026.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\onlineClass-19-3-2026\onlineClass-19-3-2026\bin\Debug\onlineClass-19-3-2026.exe.config
+C:\Users\user\source\repos\onlineClass-19-3-2026\onlineClass-19-3-2026\bin\Debug\onlineClass-19-3-2026.exe
+C:\Users\user\source\repos\onlineClass-19-3-2026\onlineClass-19-3-2026\bin\Debug\onlineClass-19-3-2026.pdb
+C:\Users\user\source\repos\onlineClass-19-3-2026\onlineClass-19-3-2026\obj\Debug\onlineClass-19-3-2026.exe
+C:\Users\user\source\repos\onlineClass-19-3-2026\onlineClass-19-3-2026\obj\Debug\onlineClass-19-3-2026.pdb

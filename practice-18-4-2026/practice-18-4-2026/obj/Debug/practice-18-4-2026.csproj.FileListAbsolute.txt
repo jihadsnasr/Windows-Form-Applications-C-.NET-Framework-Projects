@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\practice-18-4-2026\practice-18-4-2026\obj\Debug\practice-18-4-2026.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\practice-18-4-2026\practice-18-4-2026\obj\Debug\practice_18_4_2026.Form1.resources
+C:\Users\user\source\repos\practice-18-4-2026\practice-18-4-2026\obj\Debug\practice_18_4_2026.Properties.Resources.resources
+C:\Users\user\source\repos\practice-18-4-2026\practice-18-4-2026\obj\Debug\practice-18-4-2026.csproj.GenerateResource.cache
+C:\Users\user\source\repos\practice-18-4-2026\practice-18-4-2026\obj\Debug\practice-18-4-2026.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\practice-18-4-2026\practice-18-4-2026\bin\Debug\practice-18-4-2026.exe.config
+C:\Users\user\source\repos\practice-18-4-2026\practice-18-4-2026\bin\Debug\practice-18-4-2026.exe
+C:\Users\user\source\repos\practice-18-4-2026\practice-18-4-2026\bin\Debug\practice-18-4-2026.pdb
+C:\Users\user\source\repos\practice-18-4-2026\practice-18-4-2026\obj\Debug\practice-18-4-2026.exe
+C:\Users\user\source\repos\practice-18-4-2026\practice-18-4-2026\obj\Debug\practice-18-4-2026.pdb

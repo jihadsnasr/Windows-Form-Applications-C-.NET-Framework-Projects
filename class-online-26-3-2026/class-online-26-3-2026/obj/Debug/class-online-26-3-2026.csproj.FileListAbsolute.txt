@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\class-online-26-3-2026\class-online-26-3-2026\bin\Debug\class-online-26-3-2026.exe.config
+C:\Users\user\source\repos\class-online-26-3-2026\class-online-26-3-2026\bin\Debug\class-online-26-3-2026.exe
+C:\Users\user\source\repos\class-online-26-3-2026\class-online-26-3-2026\bin\Debug\class-online-26-3-2026.pdb
+C:\Users\user\source\repos\class-online-26-3-2026\class-online-26-3-2026\obj\Debug\class-online-26-3-2026.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\class-online-26-3-2026\class-online-26-3-2026\obj\Debug\class_online_26_3_2026.Form1.resources
+C:\Users\user\source\repos\class-online-26-3-2026\class-online-26-3-2026\obj\Debug\class_online_26_3_2026.Properties.Resources.resources
+C:\Users\user\source\repos\class-online-26-3-2026\class-online-26-3-2026\obj\Debug\class-online-26-3-2026.csproj.GenerateResource.cache
+C:\Users\user\source\repos\class-online-26-3-2026\class-online-26-3-2026\obj\Debug\class-online-26-3-2026.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\class-online-26-3-2026\class-online-26-3-2026\obj\Debug\class-online-26-3-2026.exe
+C:\Users\user\source\repos\class-online-26-3-2026\class-online-26-3-2026\obj\Debug\class-online-26-3-2026.pdb

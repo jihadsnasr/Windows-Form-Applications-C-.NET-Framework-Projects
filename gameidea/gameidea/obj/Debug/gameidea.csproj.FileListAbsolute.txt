@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\gameidea\gameidea\obj\Debug\gameidea.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\gameidea\gameidea\obj\Debug\gameidea.Form1.resources
+C:\Users\user\source\repos\gameidea\gameidea\obj\Debug\gameidea.Properties.Resources.resources
+C:\Users\user\source\repos\gameidea\gameidea\obj\Debug\gameidea.csproj.GenerateResource.cache
+C:\Users\user\source\repos\gameidea\gameidea\obj\Debug\gameidea.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\gameidea\gameidea\bin\Debug\gameidea.exe.config
+C:\Users\user\source\repos\gameidea\gameidea\bin\Debug\gameidea.exe
+C:\Users\user\source\repos\gameidea\gameidea\bin\Debug\gameidea.pdb
+C:\Users\user\source\repos\gameidea\gameidea\obj\Debug\gameidea.exe
+C:\Users\user\source\repos\gameidea\gameidea\obj\Debug\gameidea.pdb

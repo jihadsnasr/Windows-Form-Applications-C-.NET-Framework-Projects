@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\onlineClass-19-3-2026\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45F64C7A-C07A-4F03-9F9D-A9959260B58C}|onlineClass-19-3-2026\\onlineClass-19-3-2026.csproj|c:\\users\\user\\source\\repos\\onlineclass-19-3-2026\\onlineclass-19-3-2026\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45F64C7A-C07A-4F03-9F9D-A9959260B58C}|onlineClass-19-3-2026\\onlineClass-19-3-2026.csproj|solutionrelative:onlineclass-19-3-2026\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45F64C7A-C07A-4F03-9F9D-A9959260B58C}|onlineClass-19-3-2026\\onlineClass-19-3-2026.csproj|c:\\users\\user\\source\\repos\\onlineclass-19-3-2026\\onlineclass-19-3-2026\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45F64C7A-C07A-4F03-9F9D-A9959260B58C}|onlineClass-19-3-2026\\onlineClass-19-3-2026.csproj|solutionrelative:onlineclass-19-3-2026\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\onlineClass-19-3-2026\\onlineClass-19-3-2026\\Form1.cs",
+              "RelativeDocumentMoniker": "onlineClass-19-3-2026\\Form1.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\onlineClass-19-3-2026\\onlineClass-19-3-2026\\Form1.cs*",
+              "RelativeToolTip": "onlineClass-19-3-2026\\Form1.cs*",
+              "ViewState": "AgIAABcAAAAAAAAAAAAcwC4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:41:13.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\onlineClass-19-3-2026\\onlineClass-19-3-2026\\Form1.cs",
+              "RelativeDocumentMoniker": "onlineClass-19-3-2026\\Form1.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\onlineClass-19-3-2026\\onlineClass-19-3-2026\\Form1.cs [Design]*",
+              "RelativeToolTip": "onlineClass-19-3-2026\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:34:11.412Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

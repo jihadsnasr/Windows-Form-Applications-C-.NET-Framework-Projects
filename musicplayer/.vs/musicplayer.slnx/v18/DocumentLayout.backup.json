@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\musicplayer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89F9967F-F072-4E22-88B5-7F3A07AB3BEC}|musicplayer\\musicplayer.csproj|c:\\users\\user\\source\\repos\\musicplayer\\musicplayer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F9967F-F072-4E22-88B5-7F3A07AB3BEC}|musicplayer\\musicplayer.csproj|solutionrelative:musicplayer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F9967F-F072-4E22-88B5-7F3A07AB3BEC}|musicplayer\\musicplayer.csproj|C:\\Users\\user\\source\\repos\\musicplayer\\musicplayer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{89F9967F-F072-4E22-88B5-7F3A07AB3BEC}|musicplayer\\musicplayer.csproj|solutionrelative:musicplayer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\musicplayer\\musicplayer\\Form1.cs",
+              "RelativeDocumentMoniker": "musicplayer\\Form1.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\musicplayer\\musicplayer\\Form1.cs",
+              "RelativeToolTip": "musicplayer\\Form1.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAmwLYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T18:36:44.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\musicplayer\\musicplayer\\Form1.cs",
+              "RelativeDocumentMoniker": "musicplayer\\Form1.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\musicplayer\\musicplayer\\Form1.cs [Design]",
+              "RelativeToolTip": "musicplayer\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T18:34:28.793Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

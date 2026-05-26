@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\revision-2-22\revision-2-22\bin\Debug\revision-2-22.exe.config
+C:\Users\user\source\repos\revision-2-22\revision-2-22\bin\Debug\revision-2-22.exe
+C:\Users\user\source\repos\revision-2-22\revision-2-22\bin\Debug\revision-2-22.pdb
+C:\Users\user\source\repos\revision-2-22\revision-2-22\obj\Debug\revision-2-22.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\revision-2-22\revision-2-22\obj\Debug\revision_2_22.Form1.resources
+C:\Users\user\source\repos\revision-2-22\revision-2-22\obj\Debug\revision_2_22.Properties.Resources.resources
+C:\Users\user\source\repos\revision-2-22\revision-2-22\obj\Debug\revision-2-22.csproj.GenerateResource.cache
+C:\Users\user\source\repos\revision-2-22\revision-2-22\obj\Debug\revision-2-22.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\revision-2-22\revision-2-22\obj\Debug\revision-2-22.exe
+C:\Users\user\source\repos\revision-2-22\revision-2-22\obj\Debug\revision-2-22.pdb

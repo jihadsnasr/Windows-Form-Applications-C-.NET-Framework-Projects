@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\todoapiagain\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E84BAE9-7A53-4A09-B99F-42E7839787DE}|todoapiagain\\HotelBookingAPI.csproj|c:\\users\\user\\source\\repos\\todoapiagain\\todoapiagain\\data\\apicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E84BAE9-7A53-4A09-B99F-42E7839787DE}|todoapiagain\\HotelBookingAPI.csproj|solutionrelative:todoapiagain\\data\\apicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E84BAE9-7A53-4A09-B99F-42E7839787DE}|todoapiagain\\todoapiagain.csproj|c:\\users\\user\\source\\repos\\todoapiagain\\todoapiagain\\models\\hotelbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E84BAE9-7A53-4A09-B99F-42E7839787DE}|todoapiagain\\todoapiagain.csproj|solutionrelative:todoapiagain\\models\\hotelbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E84BAE9-7A53-4A09-B99F-42E7839787DE}|todoapiagain\\todoapiagain.csproj|c:\\users\\user\\source\\repos\\todoapiagain\\todoapiagain\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E84BAE9-7A53-4A09-B99F-42E7839787DE}|todoapiagain\\todoapiagain.csproj|solutionrelative:todoapiagain\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E84BAE9-7A53-4A09-B99F-42E7839787DE}|todoapiagain\\todoapiagain.csproj|c:\\users\\user\\source\\repos\\todoapiagain\\todoapiagain\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9E84BAE9-7A53-4A09-B99F-42E7839787DE}|todoapiagain\\todoapiagain.csproj|solutionrelative:todoapiagain\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApiContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\todoapiagain\\todoapiagain\\Data\\ApiContext.cs",
+              "RelativeDocumentMoniker": "todoapiagain\\Data\\ApiContext.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\todoapiagain\\todoapiagain\\Data\\ApiContext.cs*",
+              "RelativeToolTip": "todoapiagain\\Data\\ApiContext.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T13:59:48.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HotelBooking.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\todoapiagain\\todoapiagain\\Models\\HotelBooking.cs",
+              "RelativeDocumentMoniker": "todoapiagain\\Models\\HotelBooking.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\todoapiagain\\todoapiagain\\Models\\HotelBooking.cs",
+              "RelativeToolTip": "todoapiagain\\Models\\HotelBooking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T13:57:04.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\todoapiagain\\todoapiagain\\Program.cs",
+              "RelativeDocumentMoniker": "todoapiagain\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\todoapiagain\\todoapiagain\\Program.cs",
+              "RelativeToolTip": "todoapiagain\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T13:37:19.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\todoapiagain\\todoapiagain\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "todoapiagain\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\todoapiagain\\todoapiagain\\Properties\\launchSettings.json",
+              "RelativeToolTip": "todoapiagain\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-07T13:35:07.827Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

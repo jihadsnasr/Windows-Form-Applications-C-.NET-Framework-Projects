@@ -1,0 +1,93 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\TicTacToe-JSN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{951E916F-AE46-4736-80C4-1FBC87D4B643}|TicTacToe-JSN\\TicTacToe-JSN.csproj|c:\\users\\user\\source\\repos\\tictactoe-jsn\\tictactoe-jsn\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951E916F-AE46-4736-80C4-1FBC87D4B643}|TicTacToe-JSN\\TicTacToe-JSN.csproj|solutionrelative:tictactoe-jsn\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951E916F-AE46-4736-80C4-1FBC87D4B643}|TicTacToe-JSN\\TicTacToe-JSN.csproj|c:\\users\\user\\source\\repos\\tictactoe-jsn\\tictactoe-jsn\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{951E916F-AE46-4736-80C4-1FBC87D4B643}|TicTacToe-JSN\\TicTacToe-JSN.csproj|solutionrelative:tictactoe-jsn\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|TicTacToe-JSN||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951E916F-AE46-4736-80C4-1FBC87D4B643}|TicTacToe-JSN\\TicTacToe-JSN.csproj|c:\\users\\user\\source\\repos\\tictactoe-jsn\\tictactoe-jsn\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{951E916F-AE46-4736-80C4-1FBC87D4B643}|TicTacToe-JSN\\TicTacToe-JSN.csproj|solutionrelative:tictactoe-jsn\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TicTacToe-JSN",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToe-JSN\\TicTacToe-JSN\\TicTacToe-JSN.csproj",
+              "RelativeDocumentMoniker": "TicTacToe-JSN\\TicTacToe-JSN.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToe-JSN\\TicTacToe-JSN\\TicTacToe-JSN.csproj",
+              "RelativeToolTip": "TicTacToe-JSN\\TicTacToe-JSN.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-11T18:04:39.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToe-JSN\\TicTacToe-JSN\\Form1.cs",
+              "RelativeDocumentMoniker": "TicTacToe-JSN\\Form1.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToe-JSN\\TicTacToe-JSN\\Form1.cs",
+              "RelativeToolTip": "TicTacToe-JSN\\Form1.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T15:24:52.246Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "80507956-2ac7-4cea-842d-334d09f1dd1d",
+        "Display": 1,
+        "X": 256,
+        "Y": 113,
+        "Width": 950,
+        "Height": 681,
+        "WindowState": 2
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\TicTacToe-JSN\\TicTacToe-JSN\\Form1.cs",
+              "RelativeDocumentMoniker": "TicTacToe-JSN\\Form1.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\TicTacToe-JSN\\TicTacToe-JSN\\Form1.cs [Design]",
+              "RelativeToolTip": "TicTacToe-JSN\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T15:20:39.606Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

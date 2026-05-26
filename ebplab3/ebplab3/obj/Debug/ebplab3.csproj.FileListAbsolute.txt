@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\ebplab3\ebplab3\bin\Debug\ebplab3.exe.config
+C:\Users\user\source\repos\ebplab3\ebplab3\bin\Debug\ebplab3.exe
+C:\Users\user\source\repos\ebplab3\ebplab3\bin\Debug\ebplab3.pdb
+C:\Users\user\source\repos\ebplab3\ebplab3\obj\Debug\ebplab3.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\ebplab3\ebplab3\obj\Debug\ebplab3.Form1.resources
+C:\Users\user\source\repos\ebplab3\ebplab3\obj\Debug\ebplab3.Properties.Resources.resources
+C:\Users\user\source\repos\ebplab3\ebplab3\obj\Debug\ebplab3.csproj.GenerateResource.cache
+C:\Users\user\source\repos\ebplab3\ebplab3\obj\Debug\ebplab3.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\ebplab3\ebplab3\obj\Debug\ebplab3.exe
+C:\Users\user\source\repos\ebplab3\ebplab3\obj\Debug\ebplab3.pdb

@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\inClass2-19-v2\inClass2-19-v2\bin\Debug\inClass2-19-v2.exe.config
+C:\Users\user\source\repos\inClass2-19-v2\inClass2-19-v2\bin\Debug\inClass2-19-v2.exe
+C:\Users\user\source\repos\inClass2-19-v2\inClass2-19-v2\bin\Debug\inClass2-19-v2.pdb
+C:\Users\user\source\repos\inClass2-19-v2\inClass2-19-v2\obj\Debug\inClass2-19-v2.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\inClass2-19-v2\inClass2-19-v2\obj\Debug\inClass2_19_v2.Form1.resources
+C:\Users\user\source\repos\inClass2-19-v2\inClass2-19-v2\obj\Debug\inClass2_19_v2.Properties.Resources.resources
+C:\Users\user\source\repos\inClass2-19-v2\inClass2-19-v2\obj\Debug\inClass2-19-v2.csproj.GenerateResource.cache
+C:\Users\user\source\repos\inClass2-19-v2\inClass2-19-v2\obj\Debug\inClass2-19-v2.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\inClass2-19-v2\inClass2-19-v2\obj\Debug\inClass2-19-v2.exe
+C:\Users\user\source\repos\inClass2-19-v2\inClass2-19-v2\obj\Debug\inClass2-19-v2.pdb

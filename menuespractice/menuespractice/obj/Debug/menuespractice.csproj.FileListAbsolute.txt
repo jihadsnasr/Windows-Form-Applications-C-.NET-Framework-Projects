@@ -1,0 +1,11 @@
+C:\Users\user\source\repos\menuespractice\menuespractice\bin\Debug\menuespractice.exe.config
+C:\Users\user\source\repos\menuespractice\menuespractice\bin\Debug\menuespractice.exe
+C:\Users\user\source\repos\menuespractice\menuespractice\bin\Debug\menuespractice.pdb
+C:\Users\user\source\repos\menuespractice\menuespractice\obj\Debug\menuespractice.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\menuespractice\menuespractice\obj\Debug\menuespractice.Form1.resources
+C:\Users\user\source\repos\menuespractice\menuespractice\obj\Debug\menuespractice.Properties.Resources.resources
+C:\Users\user\source\repos\menuespractice\menuespractice\obj\Debug\menuespractice.csproj.GenerateResource.cache
+C:\Users\user\source\repos\menuespractice\menuespractice\obj\Debug\menuespractice.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\menuespractice\menuespractice\obj\Debug\menuespractice.exe
+C:\Users\user\source\repos\menuespractice\menuespractice\obj\Debug\menuespractice.pdb
+C:\Users\user\source\repos\menuespractice\menuespractice\obj\Debug\menuespractice.Form2.resources

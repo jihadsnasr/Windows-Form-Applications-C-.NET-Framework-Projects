@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\JihadNasr - Lab7\JihadNasr - Lab7\bin\Debug\JihadNasr - Lab7.exe.config
+C:\Users\user\source\repos\JihadNasr - Lab7\JihadNasr - Lab7\bin\Debug\JihadNasr - Lab7.exe
+C:\Users\user\source\repos\JihadNasr - Lab7\JihadNasr - Lab7\bin\Debug\JihadNasr - Lab7.pdb
+C:\Users\user\source\repos\JihadNasr - Lab7\JihadNasr - Lab7\obj\Debug\JihadNasr - Lab7.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\JihadNasr - Lab7\JihadNasr - Lab7\obj\Debug\JihadNasr___Lab7.Form1.resources
+C:\Users\user\source\repos\JihadNasr - Lab7\JihadNasr - Lab7\obj\Debug\JihadNasr___Lab7.Properties.Resources.resources
+C:\Users\user\source\repos\JihadNasr - Lab7\JihadNasr - Lab7\obj\Debug\JihadNasr - Lab7.csproj.GenerateResource.cache
+C:\Users\user\source\repos\JihadNasr - Lab7\JihadNasr - Lab7\obj\Debug\JihadNasr - Lab7.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\JihadNasr - Lab7\JihadNasr - Lab7\obj\Debug\JihadNasr - Lab7.exe
+C:\Users\user\source\repos\JihadNasr - Lab7\JihadNasr - Lab7\obj\Debug\JihadNasr - Lab7.pdb

@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\testing1\testing1\bin\Debug\testing1.exe.config
+C:\Users\user\source\repos\testing1\testing1\bin\Debug\testing1.exe
+C:\Users\user\source\repos\testing1\testing1\bin\Debug\testing1.pdb
+C:\Users\user\source\repos\testing1\testing1\obj\Debug\testing1.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\testing1\testing1\obj\Debug\testing1.Form1.resources
+C:\Users\user\source\repos\testing1\testing1\obj\Debug\testing1.Properties.Resources.resources
+C:\Users\user\source\repos\testing1\testing1\obj\Debug\testing1.csproj.GenerateResource.cache
+C:\Users\user\source\repos\testing1\testing1\obj\Debug\testing1.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\testing1\testing1\obj\Debug\testing1.exe
+C:\Users\user\source\repos\testing1\testing1\obj\Debug\testing1.pdb

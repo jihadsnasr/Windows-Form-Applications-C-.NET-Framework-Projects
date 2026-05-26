@@ -1,0 +1,13 @@
+C:\Users\user\source\repos\Jihad-Nasr-Lab4\Jihad-Nasr-Lab4\bin\Debug\Jihad-Nasr-Lab4.exe.config
+C:\Users\user\source\repos\Jihad-Nasr-Lab4\Jihad-Nasr-Lab4\bin\Debug\Jihad-Nasr-Lab4.exe
+C:\Users\user\source\repos\Jihad-Nasr-Lab4\Jihad-Nasr-Lab4\bin\Debug\Jihad-Nasr-Lab4.pdb
+C:\Users\user\source\repos\Jihad-Nasr-Lab4\Jihad-Nasr-Lab4\bin\Debug\System.Data.OleDb.dll
+C:\Users\user\source\repos\Jihad-Nasr-Lab4\Jihad-Nasr-Lab4\bin\Debug\System.Data.OleDb.xml
+C:\Users\user\source\repos\Jihad-Nasr-Lab4\Jihad-Nasr-Lab4\obj\Debug\Jihad-Nasr-Lab4.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Jihad-Nasr-Lab4\Jihad-Nasr-Lab4\obj\Debug\Jihad_Nasr_Lab4.Form1.resources
+C:\Users\user\source\repos\Jihad-Nasr-Lab4\Jihad-Nasr-Lab4\obj\Debug\Jihad_Nasr_Lab4.Properties.Resources.resources
+C:\Users\user\source\repos\Jihad-Nasr-Lab4\Jihad-Nasr-Lab4\obj\Debug\Jihad-Nasr-Lab4.csproj.GenerateResource.cache
+C:\Users\user\source\repos\Jihad-Nasr-Lab4\Jihad-Nasr-Lab4\obj\Debug\Jihad-Nasr-Lab4.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Jihad-Nasr-Lab4\Jihad-Nasr-Lab4\obj\Debug\Jihad-Na.DC1722DC.Up2Date
+C:\Users\user\source\repos\Jihad-Nasr-Lab4\Jihad-Nasr-Lab4\obj\Debug\Jihad-Nasr-Lab4.exe
+C:\Users\user\source\repos\Jihad-Nasr-Lab4\Jihad-Nasr-Lab4\obj\Debug\Jihad-Nasr-Lab4.pdb

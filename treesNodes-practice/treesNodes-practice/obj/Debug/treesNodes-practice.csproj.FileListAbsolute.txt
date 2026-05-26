@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\treesNodes-practice\treesNodes-practice\bin\Debug\treesNodes-practice.exe.config
+C:\Users\user\source\repos\treesNodes-practice\treesNodes-practice\bin\Debug\treesNodes-practice.exe
+C:\Users\user\source\repos\treesNodes-practice\treesNodes-practice\bin\Debug\treesNodes-practice.pdb
+C:\Users\user\source\repos\treesNodes-practice\treesNodes-practice\obj\Debug\treesNodes-practice.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\treesNodes-practice\treesNodes-practice\obj\Debug\treesNodes_practice.Form1.resources
+C:\Users\user\source\repos\treesNodes-practice\treesNodes-practice\obj\Debug\treesNodes_practice.Properties.Resources.resources
+C:\Users\user\source\repos\treesNodes-practice\treesNodes-practice\obj\Debug\treesNodes-practice.csproj.GenerateResource.cache
+C:\Users\user\source\repos\treesNodes-practice\treesNodes-practice\obj\Debug\treesNodes-practice.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\treesNodes-practice\treesNodes-practice\obj\Debug\treesNodes-practice.exe
+C:\Users\user\source\repos\treesNodes-practice\treesNodes-practice\obj\Debug\treesNodes-practice.pdb

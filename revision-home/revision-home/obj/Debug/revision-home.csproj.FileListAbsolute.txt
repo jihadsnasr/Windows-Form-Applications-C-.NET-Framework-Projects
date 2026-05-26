@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\revision-home\revision-home\bin\Debug\revision-home.exe.config
+C:\Users\user\source\repos\revision-home\revision-home\bin\Debug\revision-home.exe
+C:\Users\user\source\repos\revision-home\revision-home\bin\Debug\revision-home.pdb
+C:\Users\user\source\repos\revision-home\revision-home\obj\Debug\revision-home.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\revision-home\revision-home\obj\Debug\revision_home.Form1.resources
+C:\Users\user\source\repos\revision-home\revision-home\obj\Debug\revision_home.Properties.Resources.resources
+C:\Users\user\source\repos\revision-home\revision-home\obj\Debug\revision-home.csproj.GenerateResource.cache
+C:\Users\user\source\repos\revision-home\revision-home\obj\Debug\revision-home.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\revision-home\revision-home\obj\Debug\revision-home.exe
+C:\Users\user\source\repos\revision-home\revision-home\obj\Debug\revision-home.pdb

@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\easy snake game\easy snake game\bin\Debug\easy snake game.exe.config
+C:\Users\user\source\repos\easy snake game\easy snake game\bin\Debug\easy snake game.exe
+C:\Users\user\source\repos\easy snake game\easy snake game\bin\Debug\easy snake game.pdb
+C:\Users\user\source\repos\easy snake game\easy snake game\obj\Debug\easy snake game.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\easy snake game\easy snake game\obj\Debug\easy_snake_game.Form1.resources
+C:\Users\user\source\repos\easy snake game\easy snake game\obj\Debug\easy_snake_game.Properties.Resources.resources
+C:\Users\user\source\repos\easy snake game\easy snake game\obj\Debug\easy snake game.csproj.GenerateResource.cache
+C:\Users\user\source\repos\easy snake game\easy snake game\obj\Debug\easy snake game.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\easy snake game\easy snake game\obj\Debug\easy snake game.exe
+C:\Users\user\source\repos\easy snake game\easy snake game\obj\Debug\easy snake game.pdb

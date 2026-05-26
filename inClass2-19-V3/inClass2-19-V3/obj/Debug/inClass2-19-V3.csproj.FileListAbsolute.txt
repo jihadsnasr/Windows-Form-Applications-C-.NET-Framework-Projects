@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\inClass2-19-V3\inClass2-19-V3\bin\Debug\inClass2-19-V3.exe.config
+C:\Users\user\source\repos\inClass2-19-V3\inClass2-19-V3\bin\Debug\inClass2-19-V3.exe
+C:\Users\user\source\repos\inClass2-19-V3\inClass2-19-V3\bin\Debug\inClass2-19-V3.pdb
+C:\Users\user\source\repos\inClass2-19-V3\inClass2-19-V3\obj\Debug\inClass2-19-V3.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\inClass2-19-V3\inClass2-19-V3\obj\Debug\inClass2_19_V3.Form1.resources
+C:\Users\user\source\repos\inClass2-19-V3\inClass2-19-V3\obj\Debug\inClass2_19_V3.Properties.Resources.resources
+C:\Users\user\source\repos\inClass2-19-V3\inClass2-19-V3\obj\Debug\inClass2-19-V3.csproj.GenerateResource.cache
+C:\Users\user\source\repos\inClass2-19-V3\inClass2-19-V3\obj\Debug\inClass2-19-V3.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\inClass2-19-V3\inClass2-19-V3\obj\Debug\inClass2-19-V3.exe
+C:\Users\user\source\repos\inClass2-19-V3\inClass2-19-V3\obj\Debug\inClass2-19-V3.pdb

@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\treesNodes-practice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39C08DFA-E07A-485C-8E3D-2CC87A01A65B}|treesNodes-practice\\treesNodes-practice.csproj|c:\\users\\user\\source\\repos\\treesnodes-practice\\treesnodes-practice\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C08DFA-E07A-485C-8E3D-2CC87A01A65B}|treesNodes-practice\\treesNodes-practice.csproj|solutionrelative:treesnodes-practice\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C08DFA-E07A-485C-8E3D-2CC87A01A65B}|treesNodes-practice\\treesNodes-practice.csproj|c:\\users\\user\\source\\repos\\treesnodes-practice\\treesnodes-practice\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{39C08DFA-E07A-485C-8E3D-2CC87A01A65B}|treesNodes-practice\\treesNodes-practice.csproj|solutionrelative:treesnodes-practice\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\treesNodes-practice\\treesNodes-practice\\Form1.cs",
+              "RelativeDocumentMoniker": "treesNodes-practice\\Form1.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\treesNodes-practice\\treesNodes-practice\\Form1.cs*",
+              "RelativeToolTip": "treesNodes-practice\\Form1.cs*",
+              "ViewState": "AgIAABwAAAAAAAAAAAAowCkAAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:30:16.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\treesNodes-practice\\treesNodes-practice\\Form1.cs",
+              "RelativeDocumentMoniker": "treesNodes-practice\\Form1.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\treesNodes-practice\\treesNodes-practice\\Form1.cs [Design]*",
+              "RelativeToolTip": "treesNodes-practice\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:30:14.344Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\lab9-jihadnasr\lab9-jihadnasr\bin\Debug\lab9-jihadnasr.exe.config
+C:\Users\user\source\repos\lab9-jihadnasr\lab9-jihadnasr\bin\Debug\lab9-jihadnasr.exe
+C:\Users\user\source\repos\lab9-jihadnasr\lab9-jihadnasr\bin\Debug\lab9-jihadnasr.pdb
+C:\Users\user\source\repos\lab9-jihadnasr\lab9-jihadnasr\bin\Debug\System.Data.OleDb.dll
+C:\Users\user\source\repos\lab9-jihadnasr\lab9-jihadnasr\bin\Debug\System.Data.OleDb.xml
+C:\Users\user\source\repos\lab9-jihadnasr\lab9-jihadnasr\obj\Debug\lab9-jihadnasr.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\lab9-jihadnasr\lab9-jihadnasr\obj\Debug\lab9_jihadnasr.Form1.resources
+C:\Users\user\source\repos\lab9-jihadnasr\lab9-jihadnasr\obj\Debug\lab9_jihadnasr.Properties.Resources.resources
+C:\Users\user\source\repos\lab9-jihadnasr\lab9-jihadnasr\obj\Debug\lab9-jihadnasr.csproj.GenerateResource.cache
+C:\Users\user\source\repos\lab9-jihadnasr\lab9-jihadnasr\obj\Debug\lab9-jihadnasr.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\lab9-jihadnasr\lab9-jihadnasr\obj\Debug\lab9-jih.9C3758BD.Up2Date
+C:\Users\user\source\repos\lab9-jihadnasr\lab9-jihadnasr\obj\Debug\lab9-jihadnasr.exe
+C:\Users\user\source\repos\lab9-jihadnasr\lab9-jihadnasr\obj\Debug\lab9-jihadnasr.pdb
+C:\Users\user\source\repos\lab9-jihadnasr\lab9-jihadnasr\obj\Debug\lab9_jihadnasr.Form2.resources

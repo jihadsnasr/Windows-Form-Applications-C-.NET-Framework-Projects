@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\3x3-Rubiks-cube\3x3-Rubiks-cube\bin\Debug\3x3-Rubiks-cube.exe.config
+C:\Users\user\source\repos\3x3-Rubiks-cube\3x3-Rubiks-cube\bin\Debug\3x3-Rubiks-cube.exe
+C:\Users\user\source\repos\3x3-Rubiks-cube\3x3-Rubiks-cube\bin\Debug\3x3-Rubiks-cube.pdb
+C:\Users\user\source\repos\3x3-Rubiks-cube\3x3-Rubiks-cube\obj\Debug\3x3-Rubiks-cube.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\3x3-Rubiks-cube\3x3-Rubiks-cube\obj\Debug\_3x3_Rubiks_cube.Form1.resources
+C:\Users\user\source\repos\3x3-Rubiks-cube\3x3-Rubiks-cube\obj\Debug\_3x3_Rubiks_cube.Properties.Resources.resources
+C:\Users\user\source\repos\3x3-Rubiks-cube\3x3-Rubiks-cube\obj\Debug\3x3-Rubiks-cube.csproj.GenerateResource.cache
+C:\Users\user\source\repos\3x3-Rubiks-cube\3x3-Rubiks-cube\obj\Debug\3x3-Rubiks-cube.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\3x3-Rubiks-cube\3x3-Rubiks-cube\obj\Debug\3x3-Rubiks-cube.exe
+C:\Users\user\source\repos\3x3-Rubiks-cube\3x3-Rubiks-cube\obj\Debug\3x3-Rubiks-cube.pdb
+C:\Users\user\source\repos\3x3-Rubiks-cube\3x3-Rubiks-cube\bin\Debug\3x3-Rubiks-cube.exe.manifest
+C:\Users\user\source\repos\3x3-Rubiks-cube\3x3-Rubiks-cube\bin\Debug\3x3-Rubiks-cube.application
+C:\Users\user\source\repos\3x3-Rubiks-cube\3x3-Rubiks-cube\obj\Debug\3x3-Rubiks-cube.exe.manifest
+C:\Users\user\source\repos\3x3-Rubiks-cube\3x3-Rubiks-cube\obj\Debug\3x3-Rubiks-cube.application

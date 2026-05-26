@@ -1,0 +1,43 @@
+ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
+
+263JGJPfgU6LtdEvgfWU1XP5yac29mFx
+
+MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx
+
+2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ
+
+4oQYVPkxZOOEOO5pTW81FB8j8lxXGUQw
+
+HWasnPhtq9AVKe0dmk45nxy20cvUa6EG
+
+morbNTDkSW6jIlUc0ymOdMaLnOlFVAaj
+
+dfwvzFQi4mU0wfNbFOe9RoWskMLg7eEc
+
+4CKMh1JI91bUIZZPXDqGanal4xvAg0JM
+
+LEVEL 10: FGUW5ilLVJrxX9kMYMmlN4MgbpfMiqey
+
+
+
+COMMAND: find -->  Where do you want to look, what are you looking for, and what do you want to do with it
+
+find [path] [criteria] [action]
+
+PATH:
+	. means current folder
+	/ means the entire system - requires sudo
+	~/Documents (obvious)
+
+CRITERIA: 
+	-name "example.txt" (case-sensitive) or -iname "example.txt" (case-insensitive)
+	-type f (files) or -type d (directories)
+	-size +100M (more than 100MB) or -size -10k (smaller than 10KB) 
+	-mtime -7 (modified last 7 days) or -mmin -60 (modified last 60 min)
+	
+ACTION:
+	
+	-delete
+	-exec [command] {} \; (the {} is a placeholder for the filename found)
+
+

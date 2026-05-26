@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\tree-view-online\tree-view-online\bin\Debug\tree-view-online.exe.config
+C:\Users\user\source\repos\tree-view-online\tree-view-online\bin\Debug\tree-view-online.exe
+C:\Users\user\source\repos\tree-view-online\tree-view-online\bin\Debug\tree-view-online.pdb
+C:\Users\user\source\repos\tree-view-online\tree-view-online\obj\Debug\tree-view-online.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\tree-view-online\tree-view-online\obj\Debug\tree_view_online.Form1.resources
+C:\Users\user\source\repos\tree-view-online\tree-view-online\obj\Debug\tree_view_online.Properties.Resources.resources
+C:\Users\user\source\repos\tree-view-online\tree-view-online\obj\Debug\tree-view-online.csproj.GenerateResource.cache
+C:\Users\user\source\repos\tree-view-online\tree-view-online\obj\Debug\tree-view-online.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\tree-view-online\tree-view-online\obj\Debug\tree-view-online.exe
+C:\Users\user\source\repos\tree-view-online\tree-view-online\obj\Debug\tree-view-online.pdb

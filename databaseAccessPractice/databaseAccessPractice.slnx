@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="databaseAccessPractice/databaseAccessPractice.csproj" Id="8ba81c35-98ee-4a79-8283-163d55f0f155">
+    <Platform Solution="Debug|Any CPU" Project="x86" />
+    <Platform Solution="Release|x86" Project="x86" />
+  </Project>
+</Solution>

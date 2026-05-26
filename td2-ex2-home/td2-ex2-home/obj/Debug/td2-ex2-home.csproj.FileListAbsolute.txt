@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\td2-ex2-home\td2-ex2-home\bin\Debug\td2-ex2-home.exe.config
+C:\Users\user\source\repos\td2-ex2-home\td2-ex2-home\bin\Debug\td2-ex2-home.exe
+C:\Users\user\source\repos\td2-ex2-home\td2-ex2-home\bin\Debug\td2-ex2-home.pdb
+C:\Users\user\source\repos\td2-ex2-home\td2-ex2-home\obj\Debug\td2-ex2-home.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\td2-ex2-home\td2-ex2-home\obj\Debug\td2_ex2_home.Form1.resources
+C:\Users\user\source\repos\td2-ex2-home\td2-ex2-home\obj\Debug\td2_ex2_home.Properties.Resources.resources
+C:\Users\user\source\repos\td2-ex2-home\td2-ex2-home\obj\Debug\td2-ex2-home.csproj.GenerateResource.cache
+C:\Users\user\source\repos\td2-ex2-home\td2-ex2-home\obj\Debug\td2-ex2-home.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\td2-ex2-home\td2-ex2-home\obj\Debug\td2-ex2-home.exe
+C:\Users\user\source\repos\td2-ex2-home\td2-ex2-home\obj\Debug\td2-ex2-home.pdb

@@ -1,0 +1,9 @@
+C:\Users\user\source\repos\test1233\test1233\bin\Debug\test1233.exe.config
+C:\Users\user\source\repos\test1233\test1233\bin\Debug\test1233.exe
+C:\Users\user\source\repos\test1233\test1233\bin\Debug\test1233.pdb
+C:\Users\user\source\repos\test1233\test1233\obj\Debug\test1233.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\test1233\test1233\obj\Debug\test1233.Properties.Resources.resources
+C:\Users\user\source\repos\test1233\test1233\obj\Debug\test1233.csproj.GenerateResource.cache
+C:\Users\user\source\repos\test1233\test1233\obj\Debug\test1233.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\test1233\test1233\obj\Debug\test1233.exe
+C:\Users\user\source\repos\test1233\test1233\obj\Debug\test1233.pdb

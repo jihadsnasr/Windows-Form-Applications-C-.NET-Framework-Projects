@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\TicTacToe-JSN\TicTacToe-JSN\bin\Debug\TicTacToe-JSN.exe.config
+C:\Users\user\source\repos\TicTacToe-JSN\TicTacToe-JSN\bin\Debug\TicTacToe-JSN.exe
+C:\Users\user\source\repos\TicTacToe-JSN\TicTacToe-JSN\bin\Debug\TicTacToe-JSN.pdb
+C:\Users\user\source\repos\TicTacToe-JSN\TicTacToe-JSN\obj\Debug\TicTacToe-JSN.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\TicTacToe-JSN\TicTacToe-JSN\obj\Debug\TicTacToe_JSN.Form1.resources
+C:\Users\user\source\repos\TicTacToe-JSN\TicTacToe-JSN\obj\Debug\TicTacToe_JSN.Properties.Resources.resources
+C:\Users\user\source\repos\TicTacToe-JSN\TicTacToe-JSN\obj\Debug\TicTacToe-JSN.csproj.GenerateResource.cache
+C:\Users\user\source\repos\TicTacToe-JSN\TicTacToe-JSN\obj\Debug\TicTacToe-JSN.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\TicTacToe-JSN\TicTacToe-JSN\obj\Debug\TicTacToe-JSN.exe
+C:\Users\user\source\repos\TicTacToe-JSN\TicTacToe-JSN\obj\Debug\TicTacToe-JSN.pdb
+C:\Users\user\source\repos\TicTacToe-JSN\TicTacToe-JSN\bin\Debug\TicTacToe-JSN.exe.manifest
+C:\Users\user\source\repos\TicTacToe-JSN\TicTacToe-JSN\bin\Debug\TicTacToe-JSN.application
+C:\Users\user\source\repos\TicTacToe-JSN\TicTacToe-JSN\obj\Debug\TicTacToe-JSN.exe.manifest
+C:\Users\user\source\repos\TicTacToe-JSN\TicTacToe-JSN\obj\Debug\TicTacToe-JSN.application

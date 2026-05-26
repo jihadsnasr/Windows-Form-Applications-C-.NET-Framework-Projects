@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\lab1Exercise-home\lab1Exercise-home\bin\Debug\lab1Exercise-home.exe.config
+C:\Users\user\source\repos\lab1Exercise-home\lab1Exercise-home\bin\Debug\lab1Exercise-home.exe
+C:\Users\user\source\repos\lab1Exercise-home\lab1Exercise-home\bin\Debug\lab1Exercise-home.pdb
+C:\Users\user\source\repos\lab1Exercise-home\lab1Exercise-home\obj\Debug\lab1Exercise-home.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\lab1Exercise-home\lab1Exercise-home\obj\Debug\lab1Exercise_home.Form1.resources
+C:\Users\user\source\repos\lab1Exercise-home\lab1Exercise-home\obj\Debug\lab1Exercise_home.Properties.Resources.resources
+C:\Users\user\source\repos\lab1Exercise-home\lab1Exercise-home\obj\Debug\lab1Exercise-home.csproj.GenerateResource.cache
+C:\Users\user\source\repos\lab1Exercise-home\lab1Exercise-home\obj\Debug\lab1Exercise-home.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\lab1Exercise-home\lab1Exercise-home\obj\Debug\lab1Exercise-home.exe
+C:\Users\user\source\repos\lab1Exercise-home\lab1Exercise-home\obj\Debug\lab1Exercise-home.pdb

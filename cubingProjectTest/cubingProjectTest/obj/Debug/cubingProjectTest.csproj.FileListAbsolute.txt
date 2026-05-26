@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\cubingProjectTest\cubingProjectTest\bin\Debug\cubingProjectTest.exe.config
+C:\Users\user\source\repos\cubingProjectTest\cubingProjectTest\bin\Debug\cubingProjectTest.exe
+C:\Users\user\source\repos\cubingProjectTest\cubingProjectTest\bin\Debug\cubingProjectTest.pdb
+C:\Users\user\source\repos\cubingProjectTest\cubingProjectTest\obj\Debug\cubingProjectTest.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\cubingProjectTest\cubingProjectTest\obj\Debug\cubingProjectTest.Form1.resources
+C:\Users\user\source\repos\cubingProjectTest\cubingProjectTest\obj\Debug\cubingProjectTest.Properties.Resources.resources
+C:\Users\user\source\repos\cubingProjectTest\cubingProjectTest\obj\Debug\cubingProjectTest.csproj.GenerateResource.cache
+C:\Users\user\source\repos\cubingProjectTest\cubingProjectTest\obj\Debug\cubingProjectTest.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\cubingProjectTest\cubingProjectTest\obj\Debug\cubingProjectTest.exe
+C:\Users\user\source\repos\cubingProjectTest\cubingProjectTest\obj\Debug\cubingProjectTest.pdb

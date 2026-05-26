@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\connectingToAccessPractice\connectingToAccessPractice\bin\Debug\connectingToAccessPractice.exe.config
+C:\Users\user\source\repos\connectingToAccessPractice\connectingToAccessPractice\bin\Debug\connectingToAccessPractice.exe
+C:\Users\user\source\repos\connectingToAccessPractice\connectingToAccessPractice\bin\Debug\connectingToAccessPractice.pdb
+C:\Users\user\source\repos\connectingToAccessPractice\connectingToAccessPractice\obj\Debug\connectingToAccessPractice.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\connectingToAccessPractice\connectingToAccessPractice\obj\Debug\connectingToAccessPractice.Form1.resources
+C:\Users\user\source\repos\connectingToAccessPractice\connectingToAccessPractice\obj\Debug\connectingToAccessPractice.Properties.Resources.resources
+C:\Users\user\source\repos\connectingToAccessPractice\connectingToAccessPractice\obj\Debug\connectingToAccessPractice.csproj.GenerateResource.cache
+C:\Users\user\source\repos\connectingToAccessPractice\connectingToAccessPractice\obj\Debug\connectingToAccessPractice.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\connectingToAccessPractice\connectingToAccessPractice\obj\Debug\connectingToAccessPractice.exe
+C:\Users\user\source\repos\connectingToAccessPractice\connectingToAccessPractice\obj\Debug\connectingToAccessPractice.pdb
